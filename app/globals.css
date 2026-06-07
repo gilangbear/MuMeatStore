@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* FLOAT ANIMATION */
+@keyframes floatX {
+  0% { transform: translateX(0px); }
+  50% { transform: translateX(15px); }
+  100% { transform: translateX(0px); }
+}
+
+.animate-floatX {
+  animation: floatX 3s ease-in-out infinite;
+}
+
+/* SLIDER ANIMATION */
+@keyframes slideX {
+  0% { transform: translateX(0%); }
+  28% { transform: translateX(0%); }
+
+  33% { transform: translateX(-100%); }
+  61% { transform: translateX(-100%); }
+
+  66% { transform: translateX(-200%); }
+  94% { transform: translateX(-200%); }
+
+  100% { transform: translateX(0%); }
+}
+
+.animate-slideX {
+  animation: slideX 9s infinite;
+}@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* FLOAT ANIMATION */
+@keyframes floatX {
+  0% { transform: translateX(0px); }
+  50% { transform: translateX(15px); }
+  100% { transform: translateX(0px); }
+}
+
+.animate-floatX {
+  animation: floatX 3s ease-in-out infinite;
+}
+
+/* SLIDER ANIMATION */
+@keyframes slideX {
+  0% { transform: translateX(0%); }
+  28% { transform: translateX(0%); }
+
+  33% { transform: translateX(-100%); }
+  61% { transform: translateX(-100%); }
+
+  66% { transform: translateX(-200%); }
+  94% { transform: translateX(-200%); }
+
+  100% { transform: translateX(0%); }
+}
+
+.animate-slideX {
+  animation: slideX 9s infinite;
+}
